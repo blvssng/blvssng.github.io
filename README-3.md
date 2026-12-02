@@ -6,7 +6,7 @@ A personal portfolio built to present my work as I move into **data analyst, dat
 
 ## Why I built it
 
-My experience sits across analytics, AI training data and applied machine learning, and a CV alone doesn't show how I think about data. I wanted one place where a recruiter or hiring manager can see the work itself, explained clearly, in a couple of minutes.
+My experience sits across analytics, AI training data and applied machine learning, and a resume alone doesn't show how I think about data. I wanted one place where a recruiter or hiring manager can see the work itself, explained clearly, in a couple of minutes.
 
 ## What's inside
 
@@ -50,7 +50,6 @@ Edit or replace `index.html` and commit to `main`. GitHub Pages republishes with
 
 I built this with AI assistance (Claude) for code generation and iteration. I set the direction, chose and reviewed the content, and checked the project figures against my repositories.
 
-<!-- Add credits here for any background images you keep, or replace them with your own. -->
 
 ## Credits
 
